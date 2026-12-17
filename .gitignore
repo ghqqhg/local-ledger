@@ -1,0 +1,23 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Local build caches and tooling artifacts
+work/*
+!work/debug.keystore
+.workbuddy/
+outputs/
+local.properties
+captures/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
